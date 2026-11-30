@@ -24,10 +24,6 @@
     <link rel="stylesheet" href="css/vendor.css">
     <link rel="stylesheet" href="css/styles.css">
 
-    <!-- Content Management
-    ================================================== -->
-    <script src="js/content.js"></script>
-
     <!-- favicons
     ================================================== -->
     <link rel="icon" href="favicon.ico" sizes="any">
@@ -73,9 +69,9 @@
                 <nav class="s-header__nav">
     
                     <ul class="s-header__menu-links">
-                        <li><a href="#about" class="smoothscroll" data-content="nav.whoAmI"></a></li>
-                        <li><a href="#value" class="smoothscroll" data-content="nav.whatIDo"></a></li>
-                        <li><a href="#footer" class="smoothscroll" data-content="nav.getInTouch"></a></li>
+                        <li><a href="#about" class="smoothscroll">Who I am</a></li>
+                        <li><a href="#value" class="smoothscroll">What I do</a></li>
+                        <li><a href="#footer" class="smoothscroll">Get in touch</a></li>
                     </ul> <!-- s-header__menu-links -->
 
                     <ul class="s-header__social">
@@ -103,8 +99,8 @@
 
                     <div class="column lg-12 s-intro__content-inner">
                         <!-- <div class="s-intro__content-name text-display-1">Alon Alexander Rapoport</div> -->
-                        <div class="s-intro__content-value" data-content="intro.values"></div>
-                        <h1 class="s-intro__content-title" data-content="intro.title"></h1>
+                        <div class="s-intro__content-value" id="intro-values"><span>Attribution Integrity&nbsp;</span><span>· Executive Partnerships&nbsp;</span><span>· Growth Strategy</span></div>
+                        <h1 class="s-intro__content-title">Turn <span class="bold">attribution</span><br>into <span class="bold">your growth <br>advantage</span>.</h1>
 
                         <div class="s-intro__scroll-arrow">
                             <a href="#why" class="scroll-arrow smoothscroll">
@@ -123,23 +119,23 @@
             <section id="why" class="s-why target-section">
 
                 <div class="row section-header" data-num="01">
-                    <h3 class="column lg-12 section-header__pretitle text-pretitle" data-content="whySection.pretitle"></h3>
+                    <h3 class="column lg-12 section-header__pretitle text-pretitle">Why Are You Here</h3>
                     <div class="column lg-6 stack-on-1100 section-header__primary">
-                        <h2 class="title text-display-1" data-content="whySection.title"></h2>
+                        <h2 class="title text-display-1">You've built a powerful engine.<br>Now, let's ensure the ecosystem recognizes your full potential.</h2>
                     </div>
                     <div class="column lg-6 stack-on-1100 section-header__secondary">
-                        <p class="desc" data-content="whySection.subtitle"></p>
+                        <p class="desc">The difference between technical excellence and market authority is often a matter of strategic access. I help you bridge the gap between your momentum and global recognition, leveraging over a decade of founding-level experience to turn your infrastructure into a powerful vehicle for elite partnerships.</p>
                     </div>
                 </div> <!-- end section-header -->
 
                 <div class="row">
                     <div class="column lg-6 tab-12">
-                        <h3 data-content="workWith.mediaPartners.title"></h3>
-                        <p data-content="workWith.mediaPartners.description"></p>
+                        <h3>For Media Partners</h3>
+                        <p>You’ve built a network that delivers undeniable results. I verify your signal integrity so that the world's leading Advertisers and MMPs recognize your platform as a premier, high-trust asset. We move you from a standard integrated partner to a <strong>Preferred Strategic Ally</strong>, backed by the brand authority and C-suite advocacy required to lead the market.</p>
                     </div>
                     <div class="column lg-6 tab-12">         
-                        <h3 data-content="workWith.appsAndBrands.title"></h3>
-                        <p data-content="workWith.appsAndBrands.description"></p>
+                        <h3>For Apps & Brands</h3>
+                        <p>You have the vision and the product. I architect your systems to be "MMP-Native", ensuring the ecosystem recognizes you as a Tier-1 client from day one. By securing your technical foundation, we unlock the premium features and VIP advocacy usually reserved for the industry’s elite, providing the absolute confidence and strategic access needed to scale your spend and keep your brand at the forefront of the industry.</p>
                         </p>
                     </div>
                 </div> <!-- end row -->
@@ -151,16 +147,16 @@
             <section id="about" class="s-about target-section">
 
                 <div class="row section-header" data-num="02">
-                    <h3 class="column lg-12 section-header__pretitle pretitle text-pretitle" data-content="aboutSection.pretitle"></h3>
+                    <h3 class="column lg-12 section-header__pretitle pretitle text-pretitle">Who Am I</h3>
                     <div class="column lg-6 stack-on-1100 section-header__primary">
-                        <h2 class="title text-display-1" data-content="aboutSection.title"></h2>
-                        <p class="desc" data-content="aboutSection.description"></p>
+                        <h2 class="title text-display-1">Hi, I'm Alon Alexander Rapoport,<br> a strategic consultant to brands and executives in the marketing and advertising ecosystem.</h2>
+                        <p class="desc">I’ve spent the last decade in the rooms where the rules of mobile attribution were written. As one of the core founding team at Singular, I helped build the frameworks that became the industry standard, later building the partnership infrastructure at AppsFlyer that allows the ecosystem to sync and scale today. My background provides my partners with more than just a blueprint - it offers the executive access and strategic positioning needed to turn technical momentum into Tier-1 market authority and long-term ecosystem leadership. I ensure your infrastructure is bulletproof so that your reputation remains an unshakeable asset, clearing the path for us to open doors to high-level strategic collaborations and high-stakes business opportunities with absolute confidence.</p>
                     </div>
                     <div class="column lg-6 stack-on-1100 section-header__secondary">
                         <div class="about-image">
                             <img src="images/alon-headshot.png" alt="Alon Alexander Rapoport" class="alon-headshot">
                         </div>
-                        <p class="desc" data-content="aboutSection.additionalDescription"></p>
+                        <p class="desc">I partner with those I believe make a difference - those driven by a mission and relentlessly building toward an exceptional vision. They dream big, make bold moves, listen carefully, think deeply, and commit fully to their goals. They excel independently, and thrive when collaborating with the right partners.</p>
                     </div>
                 </div> <!-- end section-header -->
 
@@ -220,12 +216,12 @@
             <section id="value" class="s-value target-section">
 
                 <div class="row section-header light-on-dark" data-num="03">
-                    <h3 class="column lg-12 section-header__pretitle text-pretitle" data-content="servicesSection.pretitle"></h3>
+                    <h3 class="column lg-12 section-header__pretitle text-pretitle">What I Do</h3>
                     <div class="column lg-6 stack-on-1100 section-header__primary">
-                        <h2 class="title text-display-1" data-content="servicesSection.title"></h2>
+                        <h2 class="title text-display-1">These are the strategic ways I typically engage, shaped by where the business is and what it needs to move forward.</h2>
                     </div>
                     <div class="column lg-6 stack-on-1100 section-header__secondary">
-                        <p class="desc" data-content="servicesSection.description"></p>
+                        <p class="desc">Different companies face different moments in their journey. Some need to establish clarity, others need momentum, and some are ready to turn progress into compounding advantage. These engagements reflect the most common stages and inflection points I work with - each shaped by what the business needs most in order to move forward with confidence.</p>
                     </div>
                 </div> <!-- end section-header -->
 
@@ -237,12 +233,12 @@
                                 <div class="service-icon service-icon--foundations"></div>
                             </div>
                             <div class="list-block__title-text">
-                                <h3 class="h5 foundations-title" data-content="service.0.title"></h3>
-                                <p class="service-subtitle desc" data-content="service.0.subtitle"></p>
+                                <h3 class="h5 foundations-title">Foundation</h3>
+                                <p class="service-subtitle desc">Reputation Architecture</p>
                             </div>
                         </div>
                         <div class="list-block__text">
-                            <p data-content="service.0.description"></p>
+                            <p><i>Foundation</i> ensures your infrastructure is as ambitious as your vision. We harmonize your attribution flows and data integrity so that your true market impact is undeniable. By verifying your architecture against the industry’s highest standards, we protect your reputation and prepare your platform for the strategic scrutiny of the world’s leading measurement platforms.</p>
                         </div>
                     </div> <!-- end list-block__item -->
         
@@ -252,12 +248,12 @@
                                 <div class="service-icon service-icon--acceleration"></div>
                             </div>
                             <div class="list-block__title-text">
-                                <h3 class="h5 acceleration-title" data-content="service.1.title"></h3>
-                                <p class="service-subtitle desc" data-content="service.1.subtitle"></p>
+                                <h3 class="h5 acceleration-title">Acceleration</h3>
+                                <p class="service-subtitle desc">Strategic Positioning</p>
                             </div>
                         </div>
                         <div class="list-block__text">
-                            <p data-content="service.1.description"></p>
+                            <p><i>Acceleration</i> is for companies ready to turn attribution clarity into momentum. We shape how your product, data, and capabilities are presented so MMPs understand where you fit and why you matter. Conversations become more focused, positioning becomes sharper, and effort starts translating into real progress.</p>
                         </div>
                     </div> <!-- end list-block__item -->
         
@@ -267,12 +263,12 @@
                                 <div class="service-icon service-icon--growth"></div>
                             </div>
                             <div class="list-block__title-text">
-                                <h3 class="h5 growth-title" data-content="service.2.title"></h3>
-                                <p class="service-subtitle desc" data-content="service.2.subtitle"></p>
+                                <h3 class="h5 growth-title">Growth</h3>
+                                <p class="service-subtitle desc">Compounding Advantage</p>
                             </div>
                         </div>
                         <div class="list-block__text">
-                            <p data-content="service.2.description"></p>
+                            <p><i>Growth</i> is for companies with strong attribution and clear positioning. We focus on turning those assets into compounding advantage. When attribution reflects reality and the business is positioned correctly with measurement platforms, growth begins to build on itself - unlocking access to more advanced capabilities, deeper collaboration, and higher-leverage opportunities.</p>
                         </div>
                     </div> <!-- end list-block__item -->
         
@@ -282,12 +278,12 @@
                                 <div class="service-icon service-icon--tailored"></div>
                             </div>
                             <div class="list-block__title-text">
-                                <h3 class="h5 tailored-title" data-content="service.3.title"></h3>
-                                <p class="service-subtitle desc" data-content="service.3.subtitle"></p>
+                                <h3 class="h5 tailored-title">Catalyst</h3>
+                                <p class="service-subtitle desc">Focused Partnership</p>
                             </div>
                         </div>
                         <div class="list-block__text">
-                            <p data-content="service.3.description"></p>
+                            <p><i>Catalyst</i> is designed for situations that don't fit a predefined stage. It's a focused partnership built around a specific ambition, challenge, or inflection point. We cut through complexity to create lasting, compounding advantage - clearer revenue impact, stronger positioning, and momentum that continues to build over time.</p>
                         </div>
                     </div> <!-- end list-block__item -->
 
@@ -300,17 +296,17 @@
         <footer id="footer" class="s-footer target-section">
 
             <div class="row section-header light-on-dark" data-num="04">
-                <h3 class="column lg-12 section-header__pretitle text-pretitle" data-content="footer.pretitle"></h3>
+                <h3 class="column lg-12 section-header__pretitle text-pretitle">Get in touch</h3>
                 <div class="column lg-6 stack-on-1100 section-header__primary">
-                    <h2 class="title text-display-1" data-content="footer.title"></h2>
+                    <h2 class="title text-display-1">Let's work together and<br>make something great.</h2>
                     <div class="contact-linkedin">
-                        <a href="https://www.linkedin.com/company/attribution-works" target="_blank" rel="noopener noreferrer" data-content="footer.linkedinUrl"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill:rgba(0, 0, 0, 1)"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg><span class="u-screen-reader-text">LinkedIn</span></a>
+                        <a href="https://www.linkedin.com/company/attribution-works" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill:rgba(0, 0, 0, 1)"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg><span class="u-screen-reader-text">LinkedIn</span></a>
                     </div>
                 </div>    
                 <div class="column lg-6 stack-on-1100 section-header__secondary">
                     
                     <div class="contact-block">
-                        <p class="desc" data-content="footer.description"></p>
+                        <p class="desc">I work with a limited number of companies at any given time. If you believe there's a strong fit, the best way to reach me is directly, if we already know each other, or through a mutual connection.</p>
                     </div>
 
                 </div>
@@ -319,7 +315,7 @@
             <div class="row s-footer__bottom">
                 <div class="column lg-12 s-footer__bottom-center">
                     <div class="ss-copyright">
-                        <span data-content="footer.copyright"></span>
+                        <span>2026 © Alexander</span>
                     </div>
                 </div>
                 </div>
@@ -341,155 +337,53 @@
     <script src="js/plugins.js"></script>
     <script src="js/main.js"></script>
 
-    <!-- Content Loading Script
+    <!-- Intro animation
     ================================================== -->
     <script>
-        // Load content when DOM is ready
-        document.addEventListener('DOMContentLoaded', function() {
-            loadContent();
-        });
+        // All copy is static in the markup above. This script only runs the
+        // intro value animation and swaps in the stacked mobile variant.
+        (function() {
+            var element = document.getElementById('intro-values');
+            var titleElement = document.querySelector('.s-intro__content-title');
+            if (!element) return;
 
-        // Update content on window resize for responsive values
-        window.addEventListener('resize', function() {
-            // Update intro values without animation if already completed
-            updateIntroValues();
-        });
+            var desktopValues = element.innerHTML;
+            var mobileValues = "<span>Attribution Integrity</span><br><span>Executive Partnerships</span><br><span>Growth Strategy</span>";
 
-        function loadContent() {
-            // Navigation
-            updateElement('[data-content="nav.whoAmI"]', getContent('nav.whoAmI'));
-            updateElement('[data-content="nav.whatIDo"]', getContent('nav.whatIDo'));
-            updateElement('[data-content="nav.getInTouch"]', getContent('nav.getInTouch'));
+            function currentValues() {
+                return window.innerWidth <= 1200 ? mobileValues : desktopValues;
+            }
 
-            // Intro Section with span animation
-            updateElement('[data-content="intro.title"]', getContent('intro.title'));
-            updateElement('[data-content="intro.subtitle"]', getContent('intro.subtitle'));
-            
-            // Load mobile or desktop values based on screen size with span animation
-            const isMobile = window.innerWidth <= 1200;
-            const valuesContent = isMobile ? getContent('intro.valuesMobile') : getContent('intro.values');
-            animateIntroSpans(valuesContent);
+            function animateIntroSpans(content) {
+                element.innerHTML = content;
+                element.classList.remove('animation-completed');
+                if (titleElement) titleElement.classList.remove('show');
 
-            // Why Section
-            updateElement('[data-content="whySection.pretitle"]', getContent('whySection.pretitle'));
-            updateElement('[data-content="whySection.title"]', getContent('whySection.title'));
-            updateElement('[data-content="whySection.subtitle"]', getContent('whySection.subtitle'));
+                setTimeout(function() {
+                    var spans = element.querySelectorAll('span');
+                    spans.forEach(function(span, index) {
+                        span.classList.remove('animate');
+                        span.offsetHeight; // force reflow
+                        setTimeout(function() { span.classList.add('animate'); }, index * 800);
+                    });
+                    setTimeout(function() {
+                        if (titleElement) titleElement.classList.add('show');
+                        element.classList.add('animation-completed');
+                    }, spans.length * 800 + 1200);
+                }, 200);
+            }
 
-            // About Section
-            updateElement('[data-content="aboutSection.pretitle"]', getContent('aboutSection.pretitle'));
-            updateElement('[data-content="aboutSection.title"]', getContent('aboutSection.title'));
-            updateElement('[data-content="aboutSection.description"]', getContent('aboutSection.description'));
-            updateElement('[data-content="aboutSection.additionalDescription"]', getContent('aboutSection.additionalDescription'));
-
-            // Services Section
-            updateElement('[data-content="servicesSection.pretitle"]', getContent('servicesSection.pretitle'));
-            updateElement('[data-content="servicesSection.title"]', getContent('servicesSection.title'));
-            updateElement('[data-content="servicesSection.description"]', getContent('servicesSection.description'));
-
-            // Load services dynamically
-            const services = getContent('servicesSection.services');
-            services.forEach((service, index) => {
-                updateElement(`[data-content="service.${index}.title"]`, service.title);
-                updateElement(`[data-content="service.${index}.subtitle"]`, service.subtitle);
-                updateElement(`[data-content="service.${index}.description"]`, service.description);
+            document.addEventListener('DOMContentLoaded', function() {
+                animateIntroSpans(currentValues());
             });
 
-            // Work With sections
-            updateElement('[data-content="workWith.appsAndBrands.title"]', getContent('workWith.appsAndBrands.title'));
-            updateElement('[data-content="workWith.appsAndBrands.description"]', getContent('workWith.appsAndBrands.description'));
-            updateElement('[data-content="workWith.appsAndBrands.result"]', getContent('workWith.appsAndBrands.result'));
-            updateElement('[data-content="workWith.mediaPartners.title"]', getContent('workWith.mediaPartners.title'));
-            updateElement('[data-content="workWith.mediaPartners.description"]', getContent('workWith.mediaPartners.description'));
-            updateElement('[data-content="workWith.mediaPartners.result"]', getContent('workWith.mediaPartners.result'));
-
-            // Footer
-            updateElement('[data-content="footer.pretitle"]', getContent('footer.pretitle'));
-            updateElement('[data-content="footer.title"]', getContent('footer.title'));
-            updateElement('[data-content="footer.description"]', getContent('footer.description'));
-            updateElement('[data-content="footer.copyright"]', getContent('footer.copyright'));
-
-            // Update LinkedIn URL
-            const linkedinLink = document.querySelector('[data-content="footer.linkedinUrl"]');
-            if (linkedinLink) {
-                linkedinLink.href = getContent('footer.linkedinUrl');
-            }
-        }
-
-        function updateElement(selector, content) {
-            const element = document.querySelector(selector);
-            if (element && content) {
-                element.innerHTML = content;
-            }
-        }
-
-        function animateIntroSpans(content) {
-            const element = document.querySelector('[data-content="intro.values"]');
-            const titleElement = document.querySelector('.s-intro__content-title');
-            
-            if (!element || !content) {
-                console.log('Element or content not found:', element, content);
-                return;
-            }
-
-            console.log('Starting animation with content:', content);
-            
-            // Set the content first
-            element.innerHTML = content;
-            
-            // Remove completed class to start fresh animation
-            element.classList.remove('animation-completed');
-            
-            // Hide title initially
-            if (titleElement) {
-                titleElement.classList.remove('show');
-            }
-
-            // Use a longer delay to ensure everything is rendered
-            setTimeout(() => {
-                const spans = element.querySelectorAll('span');
-                console.log('Found spans:', spans.length);
-                
-                spans.forEach((span, index) => {
-                    // Remove any existing animate class first
-                    span.classList.remove('animate');
-                    
-                    // Force reflow to ensure class removal is processed
-                    span.offsetHeight;
-                    
-                    // Add animate class with much longer staggered delays
-                    setTimeout(() => {
-                        console.log(`Animating span ${index}:`, span.textContent);
-                        span.classList.add('animate');
-                    }, index * 800); // 800ms delay between each span (much slower)
-                });
-                
-                // Show title and mark animation as completed after all spans finish
-                const totalSpanTime = spans.length * 800 + 1200; // All delays + animation duration
-                setTimeout(() => {
-                    if (titleElement) {
-                        titleElement.classList.add('show');
-                        console.log('Showing title');
-                    }
-                    // Mark animation as completed
-                    element.classList.add('animation-completed');
-                    console.log('Animation completed');
-                }, totalSpanTime);
-                
-            }, 200); // Longer initial delay
-        }
-
-        function updateIntroValues() {
-            const element = document.querySelector('[data-content="intro.values"]');
-            if (!element) return;
-            
-            // Check if animation has already completed
-            if (element.classList.contains('animation-completed')) {
-                // Just update content without animation
-                const isMobile = window.innerWidth <= 1200;
-                const valuesContent = isMobile ? getContent('intro.valuesMobile') : getContent('intro.values');
-                updateElement('[data-content="intro.values"]', valuesContent);
-            }
-        }
+            // Update values on resize (without animation) once the intro has finished
+            window.addEventListener('resize', function() {
+                if (element.classList.contains('animation-completed')) {
+                    element.innerHTML = currentValues();
+                }
+            });
+        })();
     </script>
 
 </body>
