@@ -5187,3 +5187,48 @@ img.u-pull-left {
         width  : var(--vspace-1_5);
     }
 }
+
+/* ===================================================================
+ * # ACCESSIBILITY
+ * ------------------------------------------------------------------- */
+.u-skip-link {
+    position   : absolute;
+    left       : -9999px;
+    top        : 0;
+    z-index    : 1000;
+    padding    : 1rem 1.6rem;
+    background : #fff;
+    color      : #000;
+}
+
+.u-skip-link:focus {
+    left : 0;
+}
+
+a:focus-visible,
+button:focus-visible,
+[role="button"]:focus-visible {
+    outline        : 2px solid currentColor;
+    outline-offset : 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration        : 0.01ms !important;
+        animation-iteration-count : 1 !important;
+        transition-duration       : 0.01ms !important;
+        transition-delay          : 0s !important;
+        scroll-behavior           : auto !important;
+    }
+
+    .brand-scroller__track {
+        animation : none !important;
+    }
+
+    .s-intro__content-value span {
+        opacity   : 1;
+        transform : none;
+    }
+}

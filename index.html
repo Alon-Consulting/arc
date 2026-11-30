@@ -96,6 +96,8 @@
 
 <body id="top">
 
+    <a class="u-skip-link" href="#content">Skip to main content</a>
+
 
     <!-- preloader
     ================================================== -->
@@ -118,14 +120,14 @@
                 <div class="s-header__block">
                     <div class="s-header__logo">
                         <a class="logo" href="/">
-                            <img src="images/alexander_logo.png" alt="Alexander" class="alexander-logo">
+                            <img src="images/alexander_logo.png" alt="Alexander" class="alexander-logo" width="944" height="235">
                         </a>
                     </div>
 
-                    <a class="s-header__menu-toggle" href="#0"><span>Menu</span></a>
+                    <a class="s-header__menu-toggle" href="#0" role="button" aria-controls="site-nav" aria-expanded="false"><span>Menu</span></a>
                 </div> <!-- end s-header__block -->
 
-                <nav class="s-header__nav">
+                <nav class="s-header__nav" id="site-nav" aria-label="Main">
     
                     <ul class="s-header__menu-links">
                         <li><a href="#about" class="smoothscroll">Who I am</a></li>
@@ -178,7 +180,7 @@
             <section id="why" class="s-why target-section">
 
                 <div class="row section-header" data-num="01">
-                    <h3 class="column lg-12 section-header__pretitle text-pretitle">Why Are You Here</h3>
+                    <p class="h3 column lg-12 section-header__pretitle text-pretitle">Why Are You Here</p>
                     <div class="column lg-6 stack-on-1100 section-header__primary">
                         <h2 class="title text-display-1">You've built a powerful engine.<br>Now, let's ensure the ecosystem recognizes your full potential.</h2>
                     </div>
@@ -195,7 +197,6 @@
                     <div class="column lg-6 tab-12">         
                         <h3>For Apps & Brands</h3>
                         <p>You have the vision and the product. I architect your systems to be "MMP-Native", ensuring the ecosystem recognizes you as a Tier-1 client from day one. By securing your technical foundation, we unlock the premium features and VIP advocacy usually reserved for the industry’s elite, providing the absolute confidence and strategic access needed to scale your spend and keep your brand at the forefront of the industry.</p>
-                        </p>
                     </div>
                 </div> <!-- end row -->
             </section> <!-- end s-why -->
@@ -206,14 +207,14 @@
             <section id="about" class="s-about target-section">
 
                 <div class="row section-header" data-num="02">
-                    <h3 class="column lg-12 section-header__pretitle pretitle text-pretitle">Who Am I</h3>
+                    <p class="h3 column lg-12 section-header__pretitle pretitle text-pretitle">Who Am I</p>
                     <div class="column lg-6 stack-on-1100 section-header__primary">
                         <h2 class="title text-display-1">Hi, I'm Alon Alexander Rapoport,<br> a strategic consultant to brands and executives in the marketing and advertising ecosystem.</h2>
                         <p class="desc">I’ve spent the last decade in the rooms where the rules of mobile attribution were written. As one of the core founding team at Singular, I helped build the frameworks that became the industry standard, later building the partnership infrastructure at AppsFlyer that allows the ecosystem to sync and scale today. My background provides my partners with more than just a blueprint - it offers the executive access and strategic positioning needed to turn technical momentum into Tier-1 market authority and long-term ecosystem leadership. I ensure your infrastructure is bulletproof so that your reputation remains an unshakeable asset, clearing the path for us to open doors to high-level strategic collaborations and high-stakes business opportunities with absolute confidence.</p>
                     </div>
                     <div class="column lg-6 stack-on-1100 section-header__secondary">
                         <div class="about-image">
-                            <img src="images/alon-headshot.png" alt="Alon Alexander Rapoport" class="alon-headshot">
+                            <img src="images/alon-headshot.png" alt="Alon Alexander Rapoport" class="alon-headshot" width="360" height="440" loading="lazy" decoding="async">
                         </div>
                         <p class="desc">I partner with those I believe make a difference - those driven by a mission and relentlessly building toward an exceptional vision. They dream big, make bold moves, listen carefully, think deeply, and commit fully to their goals. They excel independently, and thrive when collaborating with the right partners.</p>
                     </div>
@@ -226,41 +227,41 @@
                             <div class="brand-scroller__track">
                                 <!-- Brand logos - First set -->
                                 <div class="brand-item">
-                                    <img src="images/clients/appsflyer.png" alt="AppsFlyer" class="brand-logo">
+                                    <img src="images/clients/appsflyer.png" alt="AppsFlyer" class="brand-logo" width="310" height="120" loading="lazy">
                                 </div>
                                 <div class="brand-item">
-                                    <img src="images/clients/appodeal.png" alt="Appodeal" class="brand-logo">
+                                    <img src="images/clients/appodeal.png" alt="Appodeal" class="brand-logo" width="2934" height="822" loading="lazy">
                                 </div>
                                 <div class="brand-item">
-                                    <img src="images/clients/singular.png" alt="Singular" class="brand-logo">
+                                    <img src="images/clients/singular.png" alt="Singular" class="brand-logo" width="323" height="99" loading="lazy">
                                 </div>
                                 <div class="brand-item">
-                                    <img src="images/clients/adjust.png" alt="Adjust" class="brand-logo">
+                                    <img src="images/clients/adjust.png" alt="Adjust" class="brand-logo" width="400" height="168" loading="lazy">
                                 </div>
                                 <div class="brand-item">
-                                    <img src="images/clients/bidmachine.png" alt="BidMachine" class="brand-logo">
+                                    <img src="images/clients/bidmachine.png" alt="BidMachine" class="brand-logo" width="300" height="60" loading="lazy">
                                 </div>
                                 <div class="brand-item">
-                                    <img src="images/clients/cashcow.png" alt="Cash Cow" class="brand-logo">
+                                    <img src="images/clients/cashcow.png" alt="Cash Cow" class="brand-logo" width="225" height="110" loading="lazy">
                                 </div>
                                 <!-- Exact duplicate for seamless loop -->
-                                <div class="brand-item">
-                                    <img src="images/clients/appsflyer.png" alt="AppsFlyer" class="brand-logo">
+                                <div class="brand-item" aria-hidden="true">
+                                    <img src="images/clients/appsflyer.png" alt="AppsFlyer" class="brand-logo" width="310" height="120" loading="lazy">
                                 </div>
-                                <div class="brand-item">
-                                    <img src="images/clients/appodeal.png" alt="Appodeal" class="brand-logo">
+                                <div class="brand-item" aria-hidden="true">
+                                    <img src="images/clients/appodeal.png" alt="Appodeal" class="brand-logo" width="2934" height="822" loading="lazy">
                                 </div>
-                                <div class="brand-item">
-                                    <img src="images/clients/singular.png" alt="Singular" class="brand-logo">
+                                <div class="brand-item" aria-hidden="true">
+                                    <img src="images/clients/singular.png" alt="Singular" class="brand-logo" width="323" height="99" loading="lazy">
                                 </div>
-                                <div class="brand-item">
-                                    <img src="images/clients/adjust.png" alt="Adjust" class="brand-logo">
+                                <div class="brand-item" aria-hidden="true">
+                                    <img src="images/clients/adjust.png" alt="Adjust" class="brand-logo" width="400" height="168" loading="lazy">
                                 </div>
-                                <div class="brand-item">
-                                    <img src="images/clients/bidmachine.png" alt="BidMachine" class="brand-logo">
+                                <div class="brand-item" aria-hidden="true">
+                                    <img src="images/clients/bidmachine.png" alt="BidMachine" class="brand-logo" width="300" height="60" loading="lazy">
                                 </div>
-                                <div class="brand-item">
-                                    <img src="images/clients/cashcow.png" alt="Cash Cow" class="brand-logo">
+                                <div class="brand-item" aria-hidden="true">
+                                    <img src="images/clients/cashcow.png" alt="Cash Cow" class="brand-logo" width="225" height="110" loading="lazy">
                                 </div>
                             </div>
                         </div>
@@ -275,7 +276,7 @@
             <section id="value" class="s-value target-section">
 
                 <div class="row section-header light-on-dark" data-num="03">
-                    <h3 class="column lg-12 section-header__pretitle text-pretitle">What I Do</h3>
+                    <p class="h3 column lg-12 section-header__pretitle text-pretitle">What I Do</p>
                     <div class="column lg-6 stack-on-1100 section-header__primary">
                         <h2 class="title text-display-1">These are the strategic ways I typically engage, shaped by where the business is and what it needs to move forward.</h2>
                     </div>
@@ -355,7 +356,7 @@
         <footer id="footer" class="s-footer target-section">
 
             <div class="row section-header light-on-dark" data-num="04">
-                <h3 class="column lg-12 section-header__pretitle text-pretitle">Get in touch</h3>
+                <p class="h3 column lg-12 section-header__pretitle text-pretitle">Get in touch</p>
                 <div class="column lg-6 stack-on-1100 section-header__primary">
                     <h2 class="title text-display-1">Let's work together and<br>make something great.</h2>
                     <div class="contact-linkedin">
@@ -377,7 +378,6 @@
                         <span>2026 © Alexander</span>
                     </div>
                 </div>
-                </div>
             </div> <!-- s-footer__bottom -->
     
             <div class="ss-go-top">
@@ -390,11 +390,15 @@
     
         </footer> <!-- end footer -->
 
+        </section> <!-- end s-content -->
+
+    </div> <!-- end page -->
+
 
     <!-- Java Script
     ================================================== -->
-    <script src="js/plugins.js"></script>
-    <script src="js/main.js"></script>
+    <script src="js/plugins.js" defer></script>
+    <script src="js/main.js" defer></script>
 
     <!-- Intro animation
     ================================================== -->
