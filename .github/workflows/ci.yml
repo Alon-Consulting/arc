@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: ['**']
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate HTML structure
+        run: |
+          python3 - <<'PY'
+          import sys
+          from html.parser import HTMLParser
+          VOID = {'area','base','br','col','embed','hr','img','input','link','meta','source','track','wbr'}
+          class P(HTMLParser):
+              def __init__(self):
+                  super().__init__(); self.stack=[]; self.errors=[]
+              def handle_starttag(self, tag, attrs):
+                  if tag not in VOID: self.stack.append((tag, self.getpos()))
+              def handle_endtag(self, tag):
+                  if tag in VOID: return
+                  if self.stack and self.stack[-1][0]==tag: self.stack.pop()
+                  else: self.errors.append(f'unexpected </{tag}> at {self.getpos()}; open: {self.stack[-1] if self.stack else None}')
+          p=P(); p.feed(open('index.html',encoding='utf-8').read())
+          for t,pos in p.stack: p.errors.append(f'unclosed <{t}> opened at {pos}')
+          print('\n'.join(p.errors) or 'HTML structure OK')
+          sys.exit(1 if p.errors else 0)
+          PY
+
+      - name: Check JSON-LD parses
+        run: |
+          python3 - <<'PY'
+          import re, json
+          s = open('index.html', encoding='utf-8').read()
+          blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', s, re.S)
+          assert blocks, 'no JSON-LD found'
+          for b in blocks: json.loads(b)
+          print(f'{len(blocks)} JSON-LD block(s) OK')
+          PY
+
+      - name: Check image sizes (max 120KB)
+        run: |
+          big=$(find images -type f -size +120k)
+          if [ -n "$big" ]; then echo "Files over 120KB:"; echo "$big"; exit 1; fi
+          echo "All images <= 120KB"
