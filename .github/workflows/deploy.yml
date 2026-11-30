@@ -3,8 +3,7 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [ main ]
-  pull_request:
-    branches: [ main ]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -28,10 +27,21 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v4
       
+      - name: Assemble site files
+        run: |
+          mkdir -p _site
+          cp -R index.html CNAME css js images _site/
+          cp -R favicon.ico favicon-16x16.png favicon-32x32.png apple-touch-icon.png \
+                android-chrome-192x192.png android-chrome-512x512.png site.webmanifest _site/
+          for f in robots.txt sitemap.xml llms.txt; do
+            if [ -f "$f" ]; then cp "$f" _site/; fi
+          done
+          find _site -type f | sort
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: '_site'
       
       - name: Deploy to GitHub Pages
         id: deployment
