@@ -25,7 +25,12 @@
 
         html.classList.add('ss-preload');
         
-        window.addEventListener('load', function() {
+        let finished = false;
+
+        const finish = function() {
+            if (finished) return;
+            finished = true;
+
             html.classList.remove('ss-preload');
             html.classList.add('ss-loaded');
 
@@ -36,7 +41,18 @@
                     preloader.removeEventListener(e.type, afterTransition);
                 }
             });
-        });
+
+            // failsafe: if transitionend never fires, show the page anyway
+            setTimeout(function() {
+                siteBody.classList.add('ss-show');
+                preloader.style.display = 'none';
+            }, 2500);
+        };
+
+        window.addEventListener('load', finish);
+
+        // fallback: do not keep the preloader up if a resource is slow to load
+        setTimeout(finish, 4000);
 
         // window.addEventListener('beforeunload' , function() {
         //     siteBody.classList.remove('ss-show');
@@ -100,6 +116,7 @@
             event.preventDefault();
             toggleButton.classList.toggle('is-clicked');
             siteBody.classList.toggle('menu-is-open');
+            toggleButton.setAttribute('aria-expanded', siteBody.classList.contains('menu-is-open') ? 'true' : 'false');
         });
 
         mainNavWrap.querySelectorAll('.s-header__nav a').forEach(function(link) {
@@ -110,6 +127,7 @@
                 if (window.matchMedia('(max-width: 800px)').matches) {
                     toggleButton.classList.toggle('is-clicked');
                     siteBody.classList.toggle('menu-is-open');
+                    toggleButton.setAttribute('aria-expanded', siteBody.classList.contains('menu-is-open') ? 'true' : 'false');
                 }
             });
         });
@@ -120,6 +138,7 @@
             if (window.matchMedia('(min-width: 801px)').matches) {
                 if (siteBody.classList.contains('menu-is-open')) siteBody.classList.remove('menu-is-open');
                 if (toggleButton.classList.contains('is-clicked')) toggleButton.classList.remove('is-clicked');
+                toggleButton.setAttribute('aria-expanded', 'false');
             }
         });
 
@@ -531,4 +550,4 @@
 
     })();
 
-})(document.documentElement);
+})(document.documentElement);
