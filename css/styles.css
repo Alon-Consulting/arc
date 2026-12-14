@@ -3254,7 +3254,7 @@ img.u-pull-left {
         transform: translateX(0);
     }
     100% {
-        transform: translateX(calc(-1080px - 18rem)); /* 5 gaps × 3.6rem = 18rem */
+        transform: translateX(calc(-7 * (var(--item-width) + var(--gap-size)))); /* one full set: 7 logos, each followed by a gap */
     }
 }
 
@@ -3282,6 +3282,10 @@ img.u-pull-left {
         z-index: 1;
     }
     
+    .brand-scroller__track {
+        --item-width: 224px;
+    }
+
     .brand-item {
         flex: 0 0 224px;
         height: 96px;
